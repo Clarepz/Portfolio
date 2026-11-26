@@ -40,7 +40,8 @@
     <dl class="specs detail-specs">
           <div><dt>Context</dt><dd>Real-World Robotics course (HS26), ETH Zurich</dd></div>
           <div><dt>Task</dt><dd>Pick and place objects by color with a learned policy</dd></div>
-          <div><dt>Method</dt><dd>Imitation learning from demonstrations</dd></div>
+          <div><dt>Method</dt><dd>Imitation learning from recorded teleoperation episodes</dd></div>
+          <div><dt>Hardware</dt><dd>Franka arm with an ORCA hand</dd></div>
           <div><dt>Status</dt><dd>In progress</dd></div>
           <div><dt>Score</dt><dd>Number of successful relocations in a given time</dd></div>
     </dl>
@@ -56,7 +57,7 @@
 
     <div class="detail-text">
       <p>Train an imitation-learning policy to pick and place objects according to their color. It is the second task of the Real-World Robotics course at ETH Zurich (HS26), and it is still in progress.</p>
-      <p>The task has three parts: collecting an extensive dataset of demonstrations, setting up the imitation-learning training and training the policy, and deploying the policy in the real world. It is scored by the number of successful relocations within a given time.</p>
+      <p>The task has three parts: collecting an extensive dataset of demonstrations, setting up the imitation-learning training and training the policy, and deploying the policy in the real world. To collect the demonstrations, we controlled the robot (a Franka arm with an ORCA hand) by teleoperation and recorded the teleoperation episodes, then trained the policy on them. It is scored by the number of successful relocations within a given time.</p>
     </div>
 
 
